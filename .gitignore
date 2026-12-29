@@ -1,2 +1,5 @@
+
 *.exe
+*.tmp
+*.log
 ride_history.txt

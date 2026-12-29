@@ -1,0 +1,5 @@
+D205,mukesh singh,9123456784,Sedan,4.20,2
+D204,aditya malhotra,9123456783,Auto,4.70,2
+D203,krishna yadav,9123456782,SUV,4.50,5
+D202,rajendra chauhan,9123456781,Bike,4.90,1
+D201,raghav sharma,9123456780,Sedan,4.80,3
